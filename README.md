@@ -4,7 +4,7 @@ A browser-local idea notebook: three authored sample thoughts, plus your own wit
 signal (Seed, Shaping, Testing, Parked). Search, filter by signal, open one thought in the reading panel and remove
 it. Thoughts are kept in this browser's localStorage only.
 
-Live: https://ideas.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://ideas.bookchaowalit.com (deployed by Vercel Git on push to `main`, see `PRODUCT.md`).
 
 ## What it does not do
 

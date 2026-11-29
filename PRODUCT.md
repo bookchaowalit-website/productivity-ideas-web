@@ -32,12 +32,7 @@ A portfolio visitor (or the owner) who wants a quiet place to park a thought and
 ## Live URL and deploy state
 
 - Live: https://ideas.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-ideas-frontend` is deployed only by CLI (last production 2026-10-23 12:11, CLI
-  deploy of commit ac3c674, the Next 16.4.2 security patch) and its Git link names the old repository
-  `bookchaowalit/bookchaowalit-ideas-frontend`, so a push to `main` does not deploy. The live site lags `main`
-  (template MCP route, no storage validation, layout overflow at phone width, no Sentry) until the owner reconnects
-  Vercel Git to this repository (owner action D9). `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project
-  (Sentry project `productivity-ideas-web`, org `personal-yu0`).
+- The Vercel project `bookchaowalit-ideas-frontend` is Git-linked to this repository, production branch `main`: a push to `main` starts a production deploy. Verified 2026-11-28 via the Vercel API: production was at commit `9873d06` (deployed via Vercel Git). CI and the Vercel deploy run separately. `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `productivity-ideas-web`, org `personal-yu0`).
 
 ## Boundaries
 
